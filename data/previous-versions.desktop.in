@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Previous Versions
+Comment=Browse and restore earlier versions of your files from a restic backup
+Exec="@BIN@" %f
+Icon=document-open-recent
+Terminal=false
+Categories=Utility;
+Keywords=restic;backup;restore;history;
+StartupWMClass=io.github.previous_versions
